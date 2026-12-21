@@ -40,7 +40,7 @@ Use a chave **publishable** em Project Settings → API Keys do Supabase. Para u
 
 Todos os perfis ativos podem editar o cadastro pessoal. Contas inativas veem os dados básicos da própria conta e a opção de sair. Uma entrega ativa passa a ser destacada automaticamente quando o prazo vence.
 
-Veja [publicação na Vercel](docs/VERCEL.md), [API](backend/README.md), [WidgetTree](docs/WIDGET_TREE.md) e [relatório final](RELATORIO_FINAL.md).
+Veja [publicação na Vercel](docs/VERCEL.md), [API](backend/README.md), [WidgetTree](docs/WIDGET_TREE.md)
 
 ## Administração e acesso
 
